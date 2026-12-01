@@ -22,6 +22,7 @@
                         display: ['"Nunito"', 'sans-serif'],
                     },
                     colors: {
+                        // Warna biru logo resmi RA Nurul Abror (#006EB8)
                         primary: {
                             50: '#f0f8ff',
                             100: '#e0f0fe',
@@ -121,16 +122,11 @@
                 </div>
             </div>
 
-            <!-- Hero Visual / Logo & Foto Sekolah -->
+            <!-- Hero Visual / Foto Utama Sekolah -->
             <div class="relative">
-                <div class="aspect-[4/3] rounded-3xl overflow-hidden bg-gradient-to-br from-primary-600 to-primary-800 border-4 border-white shadow-xl flex flex-col items-center justify-center text-center p-6 text-white">
-                    <!-- Jika sudah ada foto kegiatan terbaik, ganti blok ini dengan <img src="assets/img/hero.jpg" class="w-full h-full object-cover" alt="Kegiatan RA Nurul Abror"> -->
-                    <img src="assets/img/logo.jpeg" alt="Logo RA Nurul Abror" class="w-28 h-28 sm:w-36 sm:h-36 object-contain bg-white p-3 rounded-2xl shadow-lg mb-4">
-                    <p class="font-display font-extrabold text-xl sm:text-2xl tracking-wide">RA NURUL ABROR</p>
-                    <span class="mt-1 inline-block bg-accent-400 text-slate-900 font-display font-extrabold text-xs sm:text-sm px-4 py-1 rounded-full">
-                        Terdepan, Prima, Juara
-                    </span>
-                    <p class="text-xs text-primary-100 mt-3 max-w-xs">Cibinong - Kabupaten Bogor • Sejak 7 September 2001</p>
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden border-4 border-white shadow-xl bg-primary-100">
+                    <!-- Simpan foto utama sekolah/kegiatan terbaik dengan nama: assets/img/hero.jpg -->
+                    <img src="assets/img/hero.jpg" onerror="this.src='assets/img/logo.jpeg'; this.classList.remove('object-cover'); this.classList.add('object-contain', 'p-8', 'bg-white');" alt="Kegiatan RA Nurul Abror Cibinong" class="w-full h-full object-cover">
                 </div>
                 <!-- Floating Badge -->
                 <div class="hidden sm:flex items-center gap-3 bg-white p-4 rounded-2xl shadow-lg border border-slate-100 absolute -bottom-5 -left-5">
@@ -144,12 +140,15 @@
         </div>
     </section>
 
-<!-- Sambutan Kepala RA -->
+    <!-- PROFIL, LEGALITAS & SAMBUTAN KEPALA SEKOLAH -->
+    <section id="profil" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+            <!-- Sambutan Kepala RA (Teks Lengkap dari Ayah) -->
             <div class="bg-primary-50/60 border border-primary-100 rounded-3xl p-6 sm:p-10 grid md:grid-cols-12 gap-8 items-start">
                 <div class="md:col-span-4 flex flex-col items-center text-center md:sticky md:top-28">
-                    <div class="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl bg-white p-3 shadow-md border border-primary-100 flex items-center justify-center">
-                        <!-- Ganti dengan foto Bapak Usup jika sudah ada: assets/img/kepala-ra.jpg -->
-                        <img src="assets/img/logo.jpeg" alt="RA Nurul Abror Cibinong" class="w-full h-full object-contain">
+                    <div class="w-40 h-44 sm:w-48 sm:h-52 rounded-2xl bg-white p-2 shadow-md border border-primary-100 overflow-hidden flex items-center justify-center">
+                        <!-- Simpan foto Bapak Usup dengan nama: assets/img/kepala-ra.jpg -->
+                        <img src="assets/img/kepala-ra.jpg" onerror="this.src='assets/img/logo.jpeg'; this.classList.remove('object-cover'); this.classList.add('object-contain', 'p-3');" alt="Kepala RA Nurul Abror - USUP, S.Pd.I., M.Pd." class="w-full h-full object-cover rounded-xl">
                     </div>
                     <div class="mt-4">
                         <p class="font-display font-extrabold text-slate-900 text-base">USUP, S.Pd.I., M.Pd.</p>
@@ -354,24 +353,49 @@
                 <p class="text-sm text-slate-600">Suasana belajar dan bermain yang bersih, aman, dan menyenangkan di RA Nurul Abror Cibinong.</p>
             </div>
 
+            <!-- Simpan 6 foto dengan nama galeri-1.jpg s.d. galeri-6.jpg di folder assets/img/ -->
             <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 1: Tampak Depan Sekolah</span>
+                <!-- Foto 1 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-1.jpg" onerror="this.style.display='none'" alt="Kegiatan 1 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Lingkungan & Gedung Sekolah</p>
+                    </div>
                 </div>
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 2: Ruang Kelas Belajar</span>
+                <!-- Foto 2 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-2.jpg" onerror="this.style.display='none'" alt="Kegiatan 2 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Kegiatan Belajar di Kelas</p>
+                    </div>
                 </div>
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 3: Area Bermain Anak</span>
+                <!-- Foto 3 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-3.jpg" onerror="this.style.display='none'" alt="Kegiatan 3 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Pembiasaan Ibadah & Doa</p>
+                    </div>
                 </div>
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 4: Praktik Salat Dhuha</span>
+                <!-- Foto 4 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-4.jpg" onerror="this.style.display='none'" alt="Kegiatan 4 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Kreativitas & Karya Anak</p>
+                    </div>
                 </div>
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 5: Kegiatan Kreativitas</span>
+                <!-- Foto 5 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-5.jpg" onerror="this.style.display='none'" alt="Kegiatan 5 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Bermain & Motorik Anak</p>
+                    </div>
                 </div>
-                <div class="aspect-[4/3] rounded-2xl bg-white border border-primary-100 shadow-sm flex flex-col items-center justify-center p-4 text-center">
-                    <span class="text-xs font-bold text-primary-700">Foto 6: Manasik / Outing Class</span>
+                <!-- Foto 6 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-white border border-primary-100 shadow-sm">
+                    <img src="assets/img/galeri-6.jpg" onerror="this.style.display='none'" alt="Kegiatan 6 RA Nurul Abror" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-900/80 via-slate-900/40 to-transparent p-3">
+                        <p class="text-xs font-bold text-white">Kegiatan Bersama & Outing</p>
+                    </div>
                 </div>
             </div>
         </div>
